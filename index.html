@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodZone Neon</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Encabezado -->
+    <header>
+        <h1 class="logo">
+            <i class="fas fa-utensils"></i> FoodZone
+        </h1>
+
+        <!-- Menú hamburguesa -->
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="menu-icon">☰</label>
+
+        <nav class="menu">
+            <a href="#comidas">Comidas</a>
+            <a href="#bebidas">Bebidas</a>
+            <a href="#snacks">Snacks</a>
+            <a href="#tortas">Tortas</a>
+            <a href="#postres">Postres</a>
+        </nav>
+    </header>
+
+    <!-- Carrusel con botones -->
+    <section class="carousel">
+        <button class="prev">&#10094;</button>
+        <div class="slides">
+            <img src="img/KioscoModerno2Editado.png" class="active" >
+            <img src="https://images.pexels.com/photos/70497/pexels-photo-70497.jpeg" >
+            <img src="https://images.pexels.com/photos/1267320/pexels-photo-1267320.jpeg">
+            <img src="https://images.pexels.com/photos/3026808/pexels-photo-3026808.jpeg">
+        </div>
+        <button class="next">&#10095;</button>
+    </section>
+
+    <section id="comidas" class="galeria">
+        <h2>Comidas</h2>
+        <div class="grid-container">
+            <div class="grid">
+
+                <div class="card">
+                    <img src="https://images.pexels.com/photos/1639562/pexels-photo-1639562.jpeg">
+                    <div class="info">
+                        <h3>Hamburguesa Clásica</h3>
+                        <p class="desc">Carne 100% res, queso cheddar y papas.</p>
+                        <span class="precio">$90 MXN</span>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.pexels.com/photos/241295/pexels-photo-241295.jpeg">
+                    <div class="info">
+                        <h3>Pizza Pepperoni</h3>
+                        <p class="desc">Recién horneada con extra queso.</p>
+                        <span class="precio">$120 MXN</span>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.pexels.com/photos/70497/pexels-photo-70497.jpeg">
+                    <div class="info">
+                        <h3>Hot Dog Especial</h3>
+                        <p class="desc">Salchicha jumbo, tocino y aderezos.</p>
+                        <span class="precio">$70 MXN</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="bebidas" class="galeria">
+        <h2>Bebidas</h2>
+        <div class="grid-container">
+            <div class="grid">
+                <div class="card">
+                    <img src="https://images.pexels.com/photos/1267320/pexels-photo-1267320.jpeg">
+                    <div class="info">
+                        <h3>Refresco Clásico</h3>
+                        <p class="desc">Bebida carbonatada de tu elección.</p>
+                        <span class="precio">$35 MXN</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://images.pexels.com/photos/1571843/pexels-photo-1571843.jpeg">
+                    <div class="info">
+                        <h3>Batido de Fresa</h3>
+                        <p class="desc">Batido cremoso con fresas naturales.</p>
+                        <span class="precio">$55 MXN</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://images.pexels.com/photos/3026808/pexels-photo-3026808.jpeg">
+                    <div class="info">
+                        <h3>Jugo Natural</h3>
+                        <p class="desc">Jugo recién exprimido de naranja.</p>
+                        <span class="precio">$40 MXN</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="snacks" class="galeria">
+        <h2>Snacks</h2>
+        <div class="grid-container">
+            <div class="grid">
+                <div class="card">
+                    <img src="https://images.pexels.com/photos/2090903/pexels-photo-2090903.jpeg">
+                    <div class="info">
+                        <h3>Papas Fritas</h3>
+                        <p class="desc">Crujientes papas con sal marina.</p>
+                        <span class="precio">$45 MXN</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://images.pexels.com/photos/1352278/pexels-photo-1352278.jpeg">
+                    <div class="info">
+                        <h3>Nuggets de Pollo</h3>
+                        <p class="desc">Crujientes por fuera, jugosos por dentro.</p>
+                        <span class="precio">$60 MXN</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://images.pexels.com/photos/376464/pexels-photo-376464.jpeg">
+                    <div class="info">
+                        <h3>Aros de Cebolla</h3>
+                        <p class="desc">Rebozados y fritos a la perfección.</p>
+                        <span class="precio">$50 MXN</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tortas" class="galeria">
+        <h2>Tortas</h2>
+        <div class="grid-container">
+            <div class="grid">
+                <div class="card">
+                    <img src="https://images.pexels.com/photos/853006/pexels-photo-853006.jpeg">
+                    <div class="info">
+                        <h3>Torta de Chocolate</h3>
+                        <p class="desc">Deliciosa torta con cobertura de chocolate.</p>
+                        <span class="precio">$85 MXN</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://images.pexels.com/photos/45202/cake-pops-pastries-cake-sweet-45202.jpeg">
+                    <div class="info">
+                        <h3>Cake Pops</h3>
+                        <p class="desc">Pequeñas delicias en palito.</p>
+                        <span class="precio">$30 MXN</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://images.pexels.com/photos/291528/pexels-photo-291528.jpeg">
+                    <div class="info">
+                        <h3>Pastel de Zanahoria</h3>
+                        <p class="desc">Esponjoso con crema de queso.</p>
+                        <span class="precio">$95 MXN</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="postres" class="galeria">
+        <h2>Postres</h2>
+        <div class="grid-container">
+            <div class="grid">
+                <div class="card">
+                    <img src="https://images.pexels.com/photos/3026808/pexels-photo-3026808.jpeg">
+                    <div class="info">
+                        <h3>Helado Artesanal</h3>
+                        <p class="desc">Helado cremoso con toppings.</p>
+                        <span class="precio">$65 MXN</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://images.pexels.com/photos/704971/pexels-photo-704971.jpeg">
+                    <div class="info">
+                        <h3>Brownie con Helado</h3>
+                        <p class="desc">Brownie caliente con bola de helado.</p>
+                        <span class="precio">$75 MXN</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://images.pexels.com/photos/1813504/pexels-photo-1813504.jpeg">
+                    <div class="info">
+                        <h3>Flan Casero</h3>
+                        <p class="desc">Tradicional flan con caramelo.</p>
+                        <span class="precio">$55 MXN</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 FoodZone - Neon Edition</p>
+    </footer>
+
+    <!-- Script para carrusel -->
+    <script>
+        const slides = document.querySelectorAll('.slides img');
+        const next = document.querySelector('.next');
+        const prev = document.querySelector('.prev');
+
+        let index = 0;
+
+        function showSlide(i) {
+            slides.forEach(s => s.classList.remove('active'));
+            slides[i].classList.add('active');
+        }
+
+        next.onclick = () => {
+            index = (index + 1) % slides.length;
+            showSlide(index);
+        };
+
+        prev.onclick = () => {
+            index = (index - 1 + slides.length) % slides.length;
+            showSlide(index);
+        };
+    </script>
+
+</body>
+</html>
